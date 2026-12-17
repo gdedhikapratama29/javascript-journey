@@ -1,11 +1,13 @@
-let strs = ['dog', 'racecar', 'car']
+let nama = ['aci', 'mael', 'andra', 'ganen', 'leku', 'fery', 'rio', 'dastin', 'rama', 'jong-un']
 
-let prefix = strs[0]
+let prefix = 'a'
 
-for (let i = 1; i < strs.length; i++) {
-  while (!strs[i].startsWith(prefix)) {
-    prefix = prefix.slice(0, -1)
+let hasil = []
+
+for (let i = 0; i < nama.length; i++) {
+  if (nama[i].includes(prefix) === true) {
+    hasil.push(i)
   }
 }
 
-console.log(`awalan yang sama = "${prefix}"`)
+console.log(hasil)

@@ -1,11 +1,13 @@
 let input = ['flower', 'flow', 'flight']
 
-let prefix = input[0]
+let prefix = 'fl'
 
-for (let i = 0; i < input.length; i++) {
-  if (input[i].includes(prefix) === true) {
-    prefix = prefix.slice(0, 2)
+let hasil = []
+
+for(let i = 0; i < input.length; i++) {
+  if(input[i].includes(prefix) === true) {
+    hasil.push(i)
   }
 }
 
-console.log(`output: ${prefix}`)
+console.log(hasil)
